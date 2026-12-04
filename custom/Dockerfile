@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 ENV LIBRARY_PATH=/lib:/usr/lib
 RUN apk add --update --no-cache \
